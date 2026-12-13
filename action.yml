@@ -1,0 +1,30 @@
+name: 'ForthClear Wholesale Manifest & GTIN Validator'
+description: 'Validate wholesale overstock and liquidation CSV manifests for GTIN/UPC/EAN check digits, leading-zero preservation, condition grades, and required B2B fields.'
+author: 'Forthcast, LLC'
+branding:
+  icon: 'check-square'
+  color: 'blue'
+inputs:
+  manifest-path:
+    description: 'Path to B2B wholesale/liquidation manifest CSV'
+    required: true
+  strict:
+    description: 'Fail the workflow if any validation errors are detected (true/false)'
+    required: false
+    default: 'true'
+outputs:
+  valid-rows:
+    description: 'Number of valid manifest rows'
+    value: ${{ steps.validate.outputs.valid_rows }}
+  error-count:
+    description: 'Total validation errors found'
+    value: ${{ steps.validate.outputs.error_count }}
+runs:
+  using: 'composite'
+  steps:
+    - id: validate
+      shell: bash
+      run: python3 "${{ github.action_path }}/validate_manifest.py"
+      env:
+        INPUT_MANIFEST_PATH: ${{ inputs.manifest-path }}
+        INPUT_STRICT: ${{ inputs.strict }}
