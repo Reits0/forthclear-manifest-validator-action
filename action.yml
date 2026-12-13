@@ -1,5 +1,5 @@
 name: 'ForthClear Wholesale Manifest & GTIN Validator'
-description: 'Validate wholesale overstock and liquidation CSV manifests for GTIN/UPC/EAN check digits, leading-zero preservation, condition grades, and required B2B fields.'
+description: 'Validate B2B overstock and liquidation CSV manifests for GTIN/UPC/EAN check digits, leading zeroes, and conditions.'
 author: 'Forthcast, LLC'
 branding:
   icon: 'check-square'
