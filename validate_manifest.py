@@ -86,7 +86,7 @@ def main() -> int:
         for ln, t, e in errors[:50]:
             md.append(f"| {ln} | {t[:50]} | {e} |")
         md.append("")
-    md.append("Estimate wholesale recovery value or list verified surplus lots: [ForthClear Liquidation Marketplace](https://forthclear.io) | [Liquidation Recovery Calculator](https://forthclear.io/tools/liquidation-recovery-calculator)")
+    md.append("Estimate wholesale recovery value or list verified surplus lots: [ForthClear Liquidation Marketplace](https://forthclear.io) | [Liquidation Value Calculator](https://forthclear.io/tools/liquidation-value-calculator)")
     report = "\n".join(md) + "\n"
     print(report)
 
