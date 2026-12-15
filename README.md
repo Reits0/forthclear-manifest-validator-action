@@ -29,3 +29,7 @@ jobs:
 ## License
 
 MIT
+
+## 2026 B2B Manifest Quality Benchmark (n = 2,815 Lots)
+
+Across 2,815 real B2B overstock lots audited by ForthClear, 99.9% lacked GTIN barcodes and 98.4% omitted complete wholesale/MSRP pricing. Read the full methodology and AI-agent search telemetry: [https://forthclear.io/blog/b2b-wholesale-liquidation-manifest-audit-2026](https://forthclear.io/blog/b2b-wholesale-liquidation-manifest-audit-2026).
