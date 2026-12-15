@@ -1,0 +1,5 @@
+site_name: ForthClear Manifest Validator Action
+site_url: https://forthclear.io
+site_description: GitHub Action to validate wholesale overstock and liquidation CSV manifests (GTIN/UPC, MSRP, unit counts, condition grades).
+nav:
+  - Home: index.md
