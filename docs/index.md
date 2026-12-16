@@ -29,6 +29,6 @@ Validate your wholesale manifest CSV in CI before listing a lot:
 
 To list verified surplus lots with free seller listing and $0 buyer platform fees, visit [ForthClear](https://forthclear.io).
 
-## 2026 B2B Manifest Quality Benchmark (n = 2,815 Lots)
+## December 2026 U.S. Census Inventory Report (CB26-204)
 
-Across 2,815 real B2B overstock lots audited by ForthClear, 99.9% lacked GTIN barcodes and 98.4% omitted complete wholesale/MSRP pricing. Read the full methodology and AI-agent search telemetry: [https://forthclear.io/blog/b2b-wholesale-liquidation-manifest-audit-2026](https://forthclear.io/blog/b2b-wholesale-liquidation-manifest-audit-2026).
+See our official NAICS category breakdown of the December 16, 2026 U.S. Census Business Inventories release (CB26-204) covering where Q1 2027 wholesale liquidation supply is building: [https://forthclear.io/blog/us-census-business-inventories-december-2026-liquidation-supply](https://forthclear.io/blog/us-census-business-inventories-december-2026-liquidation-supply).
